@@ -1,0 +1,44 @@
+{
+  "name": "pdf-replace-text",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Replace a text run in a PDF while keeping its position, size, font and color.",
+  "keywords": [
+    "pdf",
+    "text",
+    "replace",
+    "cli",
+    "wizard",
+    "pdf-lib",
+    "pdfjs"
+  ],
+  "license": "MIT",
+  "author": "mindzheng",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gnehzdnim/pdf-replace-text.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gnehzdnim/pdf-replace-text/issues"
+  },
+  "homepage": "https://github.com/gnehzdnim/pdf-replace-text#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": { "pdf-replace-text": "replace-text.mjs" },
+  "files": [
+    "replace-text.mjs",
+    "start.cmd",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node replace-text.mjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438"
+  }
+}
